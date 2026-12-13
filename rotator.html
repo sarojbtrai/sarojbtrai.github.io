@@ -773,7 +773,7 @@
 </a>
 <div class="support-message">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-<span class="support-message-text" id="supportMessageText">Support us by joining through the Join buttons if you haven't signed up yet!</span>
+<span class="support-message-text" id="supportMessageText">Support us by joining through the Join buttons if you haven&#x27;t signed up yet!</span>
 </div>
 <div class="header-actions">
 <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><span class="theme-icon">☀️</span></button>
@@ -1246,6 +1246,7 @@
 </div></div>
 </div>
 </main>
+<div class="ad-slot" style="width:100%;max-width:970px;margin:14px auto;text-align:center;"><iframe data-aa='2456370' title='Advertisement' src='//acceptable.a-ads.com/2456370/?size=Adaptive' style='border:0;padding:0;width:70%;height:auto;overflow:hidden;display:block;margin:0 auto;border-radius:var(--radius);' loading='lazy'></iframe></div>
 <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 <footer class="footer"><p>© 2026 AllFaucet.buzz • Auto-Rotator • Bookmark now and earn free crypto daily.</p></footer>
 <script>
@@ -1258,7 +1259,7 @@ let currentTheme = savedTheme || (systemPrefersDark ? 'dark' : 'light');
 function applyTheme(mode) {if (mode === 'dark') { body.classList.remove('light-mode'); themeIcon.textContent = '☀️'; }else { body.classList.add('light-mode'); themeIcon.textContent = '🌙'; }currentTheme = mode;}
 applyTheme(currentTheme);
 themeToggle.addEventListener('click', () => {const newTheme = currentTheme === 'dark' ? 'light' : 'dark';applyTheme(newTheme);localStorage.setItem('rotator-theme', newTheme);});
-const supportMessages = ["Support us by joining through the Join buttons if you haven't signed up yet!","Click on setting icon at right to show or hide faucets."];
+const supportMessages = ["Support us by joining through the Join buttons if you haven&#x27;t signed up yet!", "Click on setting icon at right to show or hide faucets."];
 let msgIndex = 0;
 const msgEl = document.getElementById('supportMessageText');
 if (msgEl) {setInterval(() => {msgEl.style.opacity = '0';setTimeout(() => {msgIndex = (msgIndex + 1) % supportMessages.length;msgEl.textContent = supportMessages[msgIndex];msgEl.style.opacity = '1';}, 300);}, 60000);}
